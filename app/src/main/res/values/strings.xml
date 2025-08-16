@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">training</string>
+    <string name="app_name">Training</string>
+    <string name="accounts">Accounts</string>
+    <string name="account_details">Account Details</string>
+    <string name="account_number">Account Number</string>
+    <string name="currency">Currency</string>
+    <string name="created_date">Created Date</string>
+    <string name="account_information">Account Information</string>
+    <string name="no_accounts_found">No accounts found</string>
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="pull_to_refresh">Pull to refresh</string>
 </resources>
