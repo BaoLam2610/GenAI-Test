@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">training</string>
+    <string name="account_number_format">Account: %s</string>
+    <string name="balance_format">%s %s</string>
 </resources>
