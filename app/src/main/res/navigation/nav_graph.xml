@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/accountsFragment">
+
+    <fragment
+        android:id="@+id/accountsFragment"
+        android:name="com.lambao.training.presentation.accounts.AccountsFragment"
+        android:label="@string/accounts_title"
+        tools:layout="@layout/fragment_accounts">
+        
+        <action
+            android:id="@+id/action_accounts_to_detail"
+            app:destination="@id/accountDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountDetailFragment"
+        android:name="com.lambao.training.presentation.detail.AccountDetailFragment"
+        android:label="@string/account_detail_title"
+        tools:layout="@layout/fragment_account_detail">
+        
+        <argument
+            android:name="accountId"
+            app:argType="string" />
+            
+        <action
+            android:id="@+id/action_detail_to_accounts"
+            app:destination="@id/accountsFragment"
+            app:popUpTo="@id/accountsFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
